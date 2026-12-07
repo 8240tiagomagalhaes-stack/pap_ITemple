@@ -1,0 +1,28 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #1f2937;
+  background: #f3f4f6;
+}
+
+body {
+  margin: 0;
+}
+
+.site-header {
+  padding: 1rem 2rem;
+  background: #1f2937;
+}
+
+.site-header a {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 48rem;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 0.75rem;
+}
