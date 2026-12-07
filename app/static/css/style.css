@@ -1,28 +1,82 @@
 :root {
-  font-family: system-ui, sans-serif;
-  color: #1f2937;
-  background: #f3f4f6;
+  font-family: Impact, "Arial Narrow", sans-serif;
+  color: #f5f2ee;
+  background: #111111;
 }
 
 body {
   margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
 }
 
-.site-header {
-  padding: 1rem 2rem;
-  background: #1f2937;
+main {
+  min-height: 100vh;
 }
 
-.site-header a {
-  color: #fff;
-  font-weight: 700;
-  text-decoration: none;
+.logo-stage {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 1.5rem;
+  box-sizing: border-box;
 }
 
-.container {
-  max-width: 48rem;
-  margin: 3rem auto;
-  padding: 2rem;
-  background: #fff;
-  border-radius: 0.75rem;
+.brand {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 4vw, 2.5rem);
+}
+
+.brand-mark {
+  width: clamp(4.5rem, 14vw, 8rem);
+  flex: 0 0 auto;
+  fill: none;
+  stroke: #e45b36;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+  stroke-width: 4;
+}
+
+.temple-roof {
+  stroke-width: 5;
+}
+
+.barbell {
+  stroke: #f5f2ee;
+  stroke-width: 5;
+}
+
+.wordmark {
+  display: grid;
+  line-height: 0.82;
+}
+
+.wordmark-iron {
+  font-size: clamp(3.5rem, 12vw, 7.5rem);
+  letter-spacing: 0.06em;
+}
+
+.wordmark-temple {
+  margin-top: 0.5rem;
+  color: #e45b36;
+  font-family: system-ui, sans-serif;
+  font-size: clamp(1rem, 3.3vw, 2rem);
+  font-weight: 800;
+  letter-spacing: 0.47em;
+}
+
+@media (max-width: 480px) {
+  .brand {
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .wordmark {
+    justify-items: center;
+  }
+
+  .wordmark-temple {
+    letter-spacing: 0.35em;
+  }
 }

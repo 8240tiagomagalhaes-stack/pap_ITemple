@@ -1,8 +1,20 @@
 {% extends "base.html" %}
 
-{% block title %}Início | Meu projecto Flask{% endblock %}
+{% block title %}Iron Temple{% endblock %}
 
 {% block content %}
-  <h1>Projecto Flask pronto</h1>
-  <p>A aplicação está a funcionar com Flask, SQLAlchemy, templates e ficheiros estáticos.</p>
+  <section class="logo-stage" aria-label="Iron Temple">
+    <div class="brand" role="img" aria-label="Iron Temple">
+      <svg class="brand-mark" viewBox="0 0 120 100" aria-hidden="true">
+        <path class="temple-roof" d="M12 34 60 8l48 26H12Z" />
+        <path class="temple-line" d="M18 42h84M20 82h80M14 91h92" />
+        <path class="temple-pillar" d="M29 43v38m21-38v38m21-38v38m21-38v38" />
+        <path class="barbell" d="M25 64h70m-62-8v16m-7-12v8m62-12v16m7-12v8" />
+      </svg>
+      <div class="wordmark" aria-hidden="true">
+        <span class="wordmark-iron">IRON</span>
+        <span class="wordmark-temple">TEMPLE</span>
+      </div>
+    </div>
+  </section>
 {% endblock %}
